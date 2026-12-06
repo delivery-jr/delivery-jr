@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/assets/banner-profile.png" alt="딜리버리 막내 — 배달현황부터 정산 명세까지, 협력사 운영을 한 화면에서" width="100%">
+<img src="https://raw.githubusercontent.com/delivery-jr/delivery-jr/main/.github/assets/banner-profile.png" alt="딜리버리 막내 — 배달현황부터 정산 명세까지, 협력사 운영을 한 화면에서" width="100%">
 
 ### 안녕하세요, 딜리버리 막내입니다
 
