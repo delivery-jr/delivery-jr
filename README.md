@@ -11,17 +11,6 @@
 
 </div>
 
-## 오픈소스
-
-| 프로젝트 | 설명 | npm |
-| --- | --- | --- |
-| [node-iris](https://github.com/delivery-junior/node-iris) | 카카오톡 봇을 TypeScript 로 — [Iris](https://github.com/dolidolih/Iris) 기반 Node.js 봇 프레임워크 (컨트롤러·데코레이터·스케줄러) | [![npm](https://img.shields.io/npm/v/@delivery-junior/node-iris.svg)](https://www.npmjs.com/package/@delivery-junior/node-iris) |
-| [create-node-iris-app](https://github.com/delivery-junior/create-node-iris-app) | 명령 한 줄로 node-iris 봇 프로젝트를 만드는 생성기 | [![npm](https://img.shields.io/npm/v/@delivery-junior/create-node-iris-app.svg)](https://www.npmjs.com/package/@delivery-junior/create-node-iris-app) |
-
-```bash
-npm create @delivery-junior/node-iris-app@latest
-```
-
 ## 바로가기
 
 - 서비스 — [jr.delivery](https://jr.delivery)
